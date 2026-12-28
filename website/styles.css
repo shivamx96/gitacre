@@ -26,17 +26,14 @@ button { font: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 9px; font-size: 23px; font-weight: 650; letter-spacing: -.8px; }
 .brand img { border-radius: 8px; }
 .nav-links { display: flex; align-items: center; gap: 28px; font-size: 13px; }
-.nav-download { color: var(--accent); font-weight: 650; }
 .hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 64px; padding-block: 48px 70px; }
 .eyebrow { font-size: 11px; font-weight: 650; letter-spacing: 1.3px; text-transform: uppercase; color: var(--accent); margin: 0 0 22px; }
 h1 { font-size: clamp(42px, 5.4vw, 64px); line-height: 1.08; letter-spacing: -3px; font-weight: 600; margin: 0 0 25px; }
-h1 span { color: var(--accent); }
 .lede { font-size: 18px; line-height: 1.65; color: var(--muted); max-width: 430px; margin: 0 0 28px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
 .button { display: inline-flex; gap: 10px; align-items: center; justify-content: center; padding: 14px 19px; border-radius: 7px; font-size: 13px; font-weight: 550; min-height: 46px; }
 .button-primary { background: var(--accent); color: white; }
 .button-primary:hover { background: var(--accent-hover); color: white; }
-.button svg { width: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .button-quiet { padding-inline: 0; font-size: 12px; }
 .requirements { font-size: 12px; color: var(--muted); margin: 15px 0 0; line-height: 1.6; }
 .product-preview { background: var(--wash); border: 1px solid #e0e3ef; border-radius: 16px; padding: 16px 22px 18px; transform: rotate(1deg); }
@@ -67,14 +64,11 @@ h3 { font-size: 21px; font-weight: 550; letter-spacing: -.5px; margin: 0 0 12px;
 .settings-preview { min-width: 0; }
 .settings-preview img { border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 8px 25px #292e5010; }
 .settings-caption { font-size: 10px; color: var(--muted); text-align: center; margin: 14px 0 0; }
-.privacy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px; border-block: 1px solid var(--line); padding-block: 36px; }
+.privacy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px; border-top: 1px solid var(--line); padding-block: 36px; }
 .privacy img { border-radius: 12px; }
 .privacy h2 { font-size: 21px; letter-spacing: -.5px; margin-bottom: 9px; }
 .privacy p { max-width: 650px; font-size: 14px; color: var(--muted); line-height: 1.75; margin: 0; }
 .privacy > a { text-decoration: underline; font-size: 13px; color: var(--accent); white-space: nowrap; }
-.closing { padding-block: 62px 65px; text-align: center; }
-.closing .eyebrow { margin-bottom: 16px; }
-.closing h2 { margin-bottom: 25px; }
 footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 28px; font-size: 11px; color: var(--muted); }
 .footer-inner .brand { font-size: 16px; color: var(--ink); }

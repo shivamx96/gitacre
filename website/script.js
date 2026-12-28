@@ -1,10 +1,3 @@
-import { selectRelease } from './releases.mjs';
-
-// The newest published release, prereleases included. /releases/latest cannot be used:
-// it excludes prereleases, and every release so far has been one, so it answers 404.
-const releaseEndpoint = "https://api.github.com/repos/shivamx96/gitacre/releases?per_page=30";
-const releasesEnabled = true;
-
 const previews = {
   repositories: {
     src: "assets/screenshots/gitacre-pending.png",
@@ -73,38 +66,6 @@ previewTabs.forEach((tab, index) => {
     selectPreview(previewTabs[nextIndex].dataset.preview, true);
   });
 });
-
-function enableRelease(release) {
-  const downloadURL = release.url;
-  const version = release.version.replace(/^v/, '');
-
-  document.querySelectorAll(".release-link, #download-button").forEach((link) => {
-    link.href = downloadURL;
-    link.classList.remove("is-unavailable");
-    link.removeAttribute("aria-disabled");
-    const label = link.querySelector("span");
-    if (label) label.textContent = "Download for macOS";
-    else link.textContent = link.classList.contains("nav-download") ? "Download" : "Download for macOS";
-  });
-
-  const note = document.querySelector("#release-note");
-  if (note) note.textContent = `${version}${release.prerelease ? ' · Prerelease' : ''} · macOS 14+ · Apple silicon + Intel`;
-}
-
-document.querySelectorAll("[aria-disabled='true']").forEach((link) => {
-  link.addEventListener("click", (event) => event.preventDefault());
-});
-
-if (releasesEnabled) {
-  fetch(releaseEndpoint, { headers: { Accept: "application/vnd.github+json" }, signal: AbortSignal.timeout(8000) })
-    .then((response) => response.ok ? response.json() : Promise.reject())
-    .then((releases) => {
-      const published = selectRelease(releases);
-      if (!published) return Promise.reject();
-      enableRelease(published);
-    })
-    .catch(() => {});
-}
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
