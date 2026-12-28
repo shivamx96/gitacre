@@ -10,7 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://gitacre.shivamx96.com">Download</a>
+  <strong>Gitacre is no longer maintained.</strong><br>
+  Existing installs can still be used. The source code and past releases are available on GitHub.
+</p>
+
+<p align="center">
+  <a href="https://gitacre.shivamx96.com">Project archive</a>
+  ·
+  <a href="https://github.com/shivamx96/gitacre/releases">Past releases</a>
   ·
   <a href="release-notes/1.0.0-beta.4.md">Release notes</a>
 </p>
@@ -29,9 +36,9 @@ gitacre keeps the Git work that needs your attention close at hand—without mak
 - **Quick actions:** reveal a checkout in Finder, open it in your preferred terminal, or visit its remote repository.
 - **A native macOS experience:** keyboard navigation, automatic background refresh, launch at login, light and dark appearances, and a global Option-Command-G shortcut.
 
-## Get started
+## Install a past release
 
-1. [Download the latest beta](https://gitacre.shivamx96.com).
+1. Choose a build from [Past releases](https://github.com/shivamx96/gitacre/releases) and download its disk image.
 2. Open the disk image and drag `gitacre` into Applications.
 3. Launch gitacre, open Settings, and choose the folders that contain your repositories.
 4. Look for the gitacre icon in the menu bar, or press Option-Command-G.
@@ -78,11 +85,9 @@ swift test
 
 ## Project resources
 
-- The static product site and its screenshots live in [`website/`](website/).
-- Maintainers can find signing, notarization, and packaging instructions in [`docs/RELEASING.md`](docs/RELEASING.md).
-- Bugs and feature requests can be reported through [GitHub Issues](https://github.com/shivamx96/gitacre/issues).
-
-gitacre is currently prerelease software.
+- The project archive and its screenshots live in [`website/`](website/).
+- The signing, notarization, and packaging process is documented in [`docs/RELEASING.md`](docs/RELEASING.md).
+- [Issue history](https://github.com/shivamx96/gitacre/issues) on GitHub.
 
 ### Background refresh
 

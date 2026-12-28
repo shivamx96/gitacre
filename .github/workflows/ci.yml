@@ -19,8 +19,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Run tests
         run: swift test
-      - name: Test website and release validation
-        run: node --test website/release.test.mjs scripts/release.test.mjs
+      - name: Test release validation
+        run: node --test scripts/release.test.mjs
       - name: Check shell syntax
         run: |
           for script in scripts/*.sh; do

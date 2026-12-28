@@ -1,12 +1,14 @@
 # gitacre website
 
-The marketing site is deliberately static: no build step, dependencies, analytics, or cookies.
+This static site serves as the Gitacre project archive. Its Past releases link goes directly to the GitHub release history, which includes prereleases.
 
 Preview it locally from the repository root:
 
 ```sh
-python3 -m http.server 8080 --directory website
+python3 -m http.server 8089 --bind 127.0.0.1 --directory website
 ```
+
+Then open <http://127.0.0.1:8089>.
 
 ## Docker
 
@@ -27,7 +29,3 @@ docker compose up --build
 ```
 
 Set `PORT` if port 8080 is already in use, for example `PORT=18080 docker compose up --build`.
-
-The download buttons use the newest published release, prereleases included, through the public GitHub Releases API. Keep their static fallback URLs in `index.html` current so downloads continue to work if that API request fails.
-
-Release selection skips drafts, local test DMGs, missing assets, and foreign download URLs. It sorts eligible releases by publication date and keeps the direct-download fallback on errors or after an eight-second timeout. Run `node --test website/release.test.mjs` from the repository root.

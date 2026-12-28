@@ -1,6 +1,6 @@
 # Releasing gitacre
 
-gitacre is distributed outside the Mac App Store as a universal, Developer ID-signed, notarized disk image.
+Gitacre is no longer maintained. This guide records how the app was distributed outside the Mac App Store as a universal, Developer ID-signed, notarized disk image.
 
 Both stable labels (`1.0.0`) and prerelease labels (`1.0.0-beta.6`) are accepted. The full release label belongs in the Git tag and artifact name. Apple bundle metadata remains numeric: `1.0.0-beta` is packaged with `CFBundleShortVersionString` set to `1.0.0` and an independently increasing `CFBundleVersion`. The full label is also written to `GitacreReleaseLabel`, so the app can tell `1.0.0-beta` from `1.0.0` even though the two share a short version string.
 
@@ -91,7 +91,7 @@ gh release create v1.0.0-beta.4 \
   --notes-file release-notes/1.0.0-beta.4.md
 ```
 
-Once the release and public repository are available, verify the download link and deploy the website container again. The site reads the newest published release from the GitHub API, so it needs no edit per release. It deliberately uses the release *list* rather than `/releases/latest`, which excludes prereleases and answers 404 while every release is a prerelease.
+The project archive links to the GitHub release history, where the published disk images remain available.
 
 ## Publish the update feed
 
